@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>আমার বাজার | AMAR BAZAR</title>
+<style>
+:root{--green:#087f5b;--dark:#12372a;--cream:#f5f8f4;--orange:#ff9f1c}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--cream);color:#17251f}
+header{background:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #10251a12}
+.top{max-width:1100px;margin:auto;padding:14px 18px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+.logo{font-size:22px;font-weight:800;color:var(--green)}.logo small{display:block;font-size:11px;letter-spacing:2px;color:#65756c}
+nav a{color:#31483c;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{max-width:1100px;margin:22px auto;padding:36px 22px;border-radius:22px;background:linear-gradient(120deg,#0b7655,#154332);color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.hero h1{font-size:clamp(28px,5vw,44px);margin:0 0 10px}.hero p{margin:0 0 20px;color:#e0f2e9}.hero .emoji{font-size:88px}
+.btn{display:inline-block;background:var(--orange);color:#242014;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:700;border:0}
+main{max-width:1100px;margin:26px auto;padding:0 18px}.heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h2{font-size:23px;margin:0 0 14px}.search{width:min(100%,320px);padding:12px 14px;border:1px solid #d5e0d8;border-radius:10px;font-size:15px}
+.categories{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0 20px}.cat{border:1px solid #d5e0d8;background:white;padding:8px 13px;border-radius:30px;cursor:pointer}.cat.active{background:var(--green);color:white;border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.card{background:white;border-radius:15px;padding:14px;box-shadow:0 3px 12px #12372a0d}
+.pic{height:112px;border-radius:12px;background:#eef6f0;display:grid;place-items:center;font-size:55px}
+.card h3{font-size:16px;margin:10px 0 5px}.price{font-weight:800;color:var(--green);margin:0 0 10px}.order{display:block;text-align:center;background:var(--green);color:white;text-decoration:none;padding:9px;border-radius:9px;font-size:14px}
+.note{background:white;padding:18px;border-radius:14px;margin:24px 0;line-height:1.8}
+footer{text-align:center;background:#12372a;color:#e6f3ec;padding:25px 15px;margin-top:35px}footer a{color:#ffcf7b}
+@media(max-width:600px){nav{display:none}.hero{margin:14px 12px;padding:25px 18px}.hero .emoji{font-size:60px}main{padding:0 12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="logo">🛍️ আমার বাজার<small>AMAR BAZAR</small></div><nav><a href="#home">হোম</a><a href="#products">পণ্য</a><a href="#contact">যোগাযোগ</a></nav></div></header>
+<section class="hero" id="home"><div><h1>আপনার পছন্দের বাজার</h1><p>প্লাস্টিক পণ্য, কিচেন ও ক্রোকারিজ সামগ্রী—এক জায়গায়।</p><a class="btn" href="#products">পণ্য দেখুন</a></div><div class="emoji">🛒</div></section>
+<main id="products">
+<div class="heading"><h2>আমাদের পণ্য</h2><input class="search" id="search" placeholder="পণ্যের নাম লিখে খুঁজুন…" aria-label="পণ্য খুঁজুন"></div>
+<div class="categories"><button class="cat active" data-cat="সব">সব পণ্য</button><button class="cat" data-cat="প্লাস্টিক">প্লাস্টিক</button><button class="cat" data-cat="কিচেন">কিচেন</button><button class="cat" data-cat="ক্রোকারিজ">ক্রোকারিজ</button></div>
+<div class="grid" id="grid">
+<article class="card" data-cat="প্লাস্টিক" data-name="প্লাস্টিকের বালতি"><div class="pic">🪣</div><h3>প্লাস্টিকের বালতি</h3><p class="price">দাম জানতে যোগাযোগ করুন</p><a class="order" href="#contact">অর্ডার / দাম জানুন</a></article>
+<article class="card" data-cat="প্লাস্টিক" data-name="প্লাস্টিকের ঝুড়ি"><div class="pic">🧺</div><h3>প্লাস্টিকের ঝুড়ি</h3><p class="price">দাম জানতে যোগাযোগ করুন</p><a class="order" href="#contact">অর্ডার / দাম জানুন</a></article>
+<article class="card" data-cat="কিচেন" data-name="কিচেন সামগ্রী"><div class="pic">🍴</div><h3>কিচেন সামগ্রী</h3><p class="price">দাম জানতে যোগাযোগ করুন</p><a class="order" href="#contact">অর্ডার / দাম জানুন</a></article>
+<article class="card" data-cat="ক্রোকারিজ" data-name="প্লেট ও বাটি"><div class="pic">🍽️</div><h3>প্লেট ও বাটি</h3><p class="price">দাম জানতে যোগাযোগ করুন</p><a class="order" href="#contact">অর্ডার / দাম জানুন</a></article>
+<article class="card" data-cat="ক্রোকারিজ" data-name="কাপ ও মগ"><div class="pic">☕</div><h3>কাপ ও মগ</h3><p class="price">দাম জানতে যোগাযোগ করুন</p><a class="order" href="#contact">অর্ডার / দাম জানুন</a></article>
+<article class="card" data-cat="প্লাস্টিক" data-name="স্টোরেজ বক্স"><div class="pic">📦</div><h3>স্টোরেজ বক্স</h3><p class="price">দাম জানতে যোগাযোগ করুন</p><a class="order" href="#contact">অর্ডার / দাম জানুন</a></article>
+</div>
+<div class="note"><b>কীভাবে অর্ডার করবেন?</b><br>পছন্দের পণ্য বেছে নিয়ে আমাদের সঙ্গে যোগাযোগ করুন। পণ্যের নাম, দাম ও ডেলিভারির তথ্য জেনে অর্ডার নিশ্চিত করুন।</div>
+<section class="note" id="contact"><h2>যোগাযোগ</h2><p>ফোন / WhatsApp নম্বর এখানে যোগ করুন।</p><p><b>ব্যবসার নাম:</b> আমার বাজার (AMAR BAZAR)</p></section>
+</main>
+<footer>© <span id="year"></span> আমার বাজার | AMAR BAZAR<br>আপনার বিশ্বস্ত অনলাইন বাজার</footer>
+<script>
+const cards=[...document.querySelectorAll('.card')];let category='সব';
+function filter(){const q=document.getElementById('search').value.trim().toLowerCase();cards.forEach(c=>{c.style.display=((category==='সব'||c.dataset.cat===category)&&c.dataset.name.toLowerCase().includes(q))?'':'none'})}
+document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.cat.active').classList.remove('active');b.classList.add('active');category=b.dataset.cat;filter()}));
+document.getElementById('search').addEventListener('input',filter);document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
